@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <IncidentDef>
+    <defName>Immigrants</defName>
+    <label>immigrant arrives at your colony</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>Citizens.IncidentWorker_ImmigrantsArrive</workerClass>
+    <baseChance>50</baseChance>
+	<earliestDay>0</earliestDay>
+	<minRefireDays>1</minRefireDays>
+    <letterLabel>Immigrant</letterLabel>
+    <letterText>An immigrant named {0} has joined the colony.</letterText>
+    <letterDef>PositiveEvent</letterDef>
+  </IncidentDef>
+</Defs>

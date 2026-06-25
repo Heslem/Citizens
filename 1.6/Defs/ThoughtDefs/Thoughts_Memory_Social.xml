@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThoughtDef>
+    <defName>MyFriendWasBanish</defName>
+	<durationDays>3</durationDays>
+    <stages>
+      <li>
+        <label>A person close to me has been exiled!</label>
+        <description>I hope he's going to be okay.</description>
+        <baseMoodEffect>-5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+</Defs>

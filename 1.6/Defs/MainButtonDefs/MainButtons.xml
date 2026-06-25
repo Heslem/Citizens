@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <MainButtonDef>
+    <defName>CitizensButton</defName>
+    <label>Citizens</label>
+    <description>Watch your citizens here</description>
+    <workerClass>Citizens.MainButtonWorker_Citizens</workerClass>
+    <order>60</order>
+    <defaultHotKey></defaultHotKey>
+  </MainButtonDef>
+
+</Defs>
