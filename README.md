@@ -29,6 +29,7 @@ This is my first mod, so I've been learning from other people's examples.
 - [AssignedWorkbenches](https://github.com/maarxx/AssignedWorkbenches) - From here I took the functionality to assign at the workbenches.
 - [Hospitality](https://github.com/OrionFive/Hospitality) - A lot of examples for me.
 - [MercenariesForMe](https://github.com/emipa606/MercenariesForMe) - Hard code, but a lot of examples
+- [Personal Doors](https://steamcommunity.com/sharedfiles/filedetails/?id=3244733349)
 
 ## Become a sponsor!
 If you want to support me or this mod you can go on my [Boosty](https://boosty.to/alexhander_meowka)
