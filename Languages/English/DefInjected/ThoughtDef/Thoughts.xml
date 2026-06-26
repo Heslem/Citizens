@@ -1,5 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <MyFriendWasBanish.stages.0.label>A person close to me has been banished!</MyFriendWasBanish.stages.0.label>
-  <MyFriendWasBanish.stages.0.description>I hope they will be alright.</MyFriendWasBanish.stages.0.description>
+  <MyFriendWasBanish.stages.0.description>I hope he will be alright.</MyFriendWasBanish.stages.0.description>
+  <MyFriendDied.stages.0.label>A person close to me has died!</MyFriendDied.stages.0.label>
+  <MyFriendDied.stages.0.description>I can't forget them...</MyFriendDied.stages.0.description>
 </LanguageData>

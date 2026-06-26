@@ -2,4 +2,6 @@
 <LanguageData>
   <MyFriendWasBanish.stages.0.label>Близкий мне человек был изгнан!</MyFriendWasBanish.stages.0.label>
   <MyFriendWasBanish.stages.0.description>Надеюсь с ним всё будет хорошо.</MyFriendWasBanish.stages.0.description>
+  <MyFriendDied.stages.0.label>Близкий мне человек умер!</MyFriendDied.stages.0.label>
+  <MyFriendDied.stages.0.description>Не могу забыть его...</MyFriendDied.stages.0.description>
 </LanguageData>
