@@ -13,7 +13,7 @@ namespace Citizens
 
         public override string SettingsCategory()
         {
-            return "Citizens";
+            return "Citizens".Translate();
         }
 
         public override void DoSettingsWindowContents(Rect inRect)

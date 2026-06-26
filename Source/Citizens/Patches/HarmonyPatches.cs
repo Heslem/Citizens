@@ -29,7 +29,7 @@ namespace Citizens
                     yield return gizmo;
 
                 if (!__instance.IsColonistPlayerControlled || 
-                    !CitizensGameComponent.Instance.Citizens.Contains(__instance) ||
+                    !Citizens.Instance.Pawns.Contains(__instance) ||
                     !CitizensSettings.allowBanish
                     ) yield break;
 
@@ -66,7 +66,7 @@ namespace Citizens
             public static bool Prefix(ref Color __result, ref Pawn pawn)
             {
                 if (CitizensSettings.isJustMigrants && 
-                    CitizensGameComponent.Instance.Citizens.Contains(pawn))
+                    Citizens.Instance.Pawns.Contains(pawn))
                 {
                     __result = Color.red;
                     return false;
@@ -81,7 +81,7 @@ namespace Citizens
             public static bool Prefix(ref DamageInfo? dinfo, ref Map map, ref bool spawned, Pawn __instance)
             {
                 if (CitizensSettings.isJustMigrants && 
-                    CitizensGameComponent.Instance.Citizens.Contains(__instance))
+                    Citizens.Instance.Pawns.Contains(__instance))
                 {
                     // TODO: add thought about pawn die only for friend
                     Pawn_CarryTracker pawn_CarryTracker = __instance.ParentHolder as Pawn_CarryTracker;

@@ -39,9 +39,7 @@ namespace Citizens.Windows
             Widgets.ButtonText(new Rect(0, y, 120, 30), "OK".Translate());
             y += 30;
             
-            CitizensGameComponent cgc = CitizensGameComponent.Instance;
-
-            HashSet<Pawn> pawns = cgc.Citizens;
+            HashSet<Pawn> pawns = Citizens.Instance.Pawns;
 
             foreach (Pawn pawn in pawns)
             {

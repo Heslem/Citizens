@@ -1,9 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using Verse;
+﻿using Verse;
 
 namespace Citizens
 {
@@ -46,7 +41,7 @@ namespace Citizens
             base.PostSpawnSetup(respawningAfterLoad);
             if (_isFirstInit)
             {
-                if (_cgc.Citizens.Contains(Citizen))
+                if (Citizens.Instance.Pawns.Contains(Citizen))
                 {
                     isCitizen = true;
                     // TODO: settings
@@ -56,7 +51,7 @@ namespace Citizens
             }
             else if (isCitizen)
             {
-                _cgc.Citizens.Add(Citizen);
+                Citizens.Instance.Pawns.Add(Citizen);
             }
 
 

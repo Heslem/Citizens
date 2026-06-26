@@ -11,7 +11,7 @@ namespace Citizens
 
         protected override bool CanFireNowSub(IncidentParms parms)
         {
-            return _citizens.Citizens.Count < CitizensSettings.maxCitizens || 
+            return Citizens.Instance.Pawns.Count < CitizensSettings.maxCitizens || 
                 !_citizens.Immigrants.IsContinue() ||
                 Find.AnyPlayerHomeMap == null;
         }
@@ -46,7 +46,7 @@ namespace Citizens
                 // TODO: debug
                 time = 1;
 
-                CitizensGameComponent.Instance.Immigrants.StartImmigration(time, count);
+                CitizensGameComponent.Instance.Immigrants.StartImmigration(time, count, parms.spawnCenter);
                 
                 Find.LetterStack.ReceiveLetter(
                     "Citizens_ImmigrantsLetter".Translate(),

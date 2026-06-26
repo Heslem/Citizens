@@ -11,8 +11,6 @@ namespace Citizens
         private Game _game;
         public static CitizensGameComponent Instance;
 
-        public HashSet<Pawn> Citizens = [];
-
         internal ImmigrantGroup Immigrants { get; private set; }
 
         public CitizensGameComponent()
@@ -34,7 +32,7 @@ namespace Citizens
 
         public override void StartedNewGame()
         {
-
+            
         }
 
         public override void GameComponentTick()
@@ -53,7 +51,7 @@ namespace Citizens
             var loc = CellFinder.RandomClosewalkCellNear(default, map, 5);
             foreach (var immigrant in pawns)
             {
-                Citizens.Add(immigrant);
+                Citizens.Instance.Pawns.Add(immigrant);
                 // TODO: bug. they can spawn in deep ocean
                 GenSpawn.Spawn(immigrant, loc, map);
             }

@@ -19,7 +19,7 @@ namespace Citizens
             }
         }
 
-        public void StartImmigration(int timeToArrive, int count)
+        public void StartImmigration(int timeToArrive, int count, IntVec3 center)
         {
             if (_isContinue || _isReady)
                 return;

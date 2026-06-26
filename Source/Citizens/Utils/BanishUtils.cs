@@ -29,10 +29,10 @@ namespace Citizens
             }
             PawnBanishUtility.Banish(pawn, false);
 
-            if (CitizensGameComponent.Instance.Citizens.Contains(pawn))
+            if (Citizens.Instance.Pawns.Contains(pawn))
             {
 
-                CitizensGameComponent.Instance.Citizens.Remove(pawn);
+                Citizens.Instance.Pawns.Remove(pawn);
             }
         }
     }
