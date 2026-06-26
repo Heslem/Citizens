@@ -12,4 +12,15 @@
       </li>
     </stages>
   </ThoughtDef>
+  <ThoughtDef>
+    <defName>MyFriendDied</defName>
+	<durationDays>15</durationDays>
+    <stages>
+      <li>
+        <label>A person close to me has been died!</label>
+        <description>I can't forgive him...</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
 </Defs>

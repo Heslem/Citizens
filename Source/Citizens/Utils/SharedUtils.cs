@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 using Verse;
 using Verse.Noise;
 
-namespace Citizens.Utils
+namespace Citizens
 {
     internal static class SharedUtils
     {

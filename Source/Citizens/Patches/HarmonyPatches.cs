@@ -83,20 +83,19 @@ namespace Citizens
                 if (CitizensSettings.isJustMigrants && 
                     Citizens.Instance.Pawns.Contains(__instance))
                 {
-                    // TODO: add thought about pawn die only for friend
-                    Pawn_CarryTracker pawn_CarryTracker = __instance.ParentHolder as Pawn_CarryTracker;
-                    Thing thing;
-                    if (pawn_CarryTracker != null && __instance.holdingOwner.TryDrop(__instance, pawn_CarryTracker.pawn.Position, pawn_CarryTracker.pawn.Map, ThingPlaceMode.Near, out thing, null, null, true))
+                    PawnUtils.GiveThoughtBecauseOfDeathOrBanish(__instance, true);
+
+                    if (__instance.ParentHolder is Pawn_CarryTracker pawn_CarryTracker && __instance.holdingOwner.TryDrop(__instance, pawn_CarryTracker.pawn.Position, pawn_CarryTracker.pawn.Map, ThingPlaceMode.Near, out Thing thing, null, null, true))
                     {
                         map = pawn_CarryTracker.pawn.Map;
                         spawned = true;
                     }
                     PawnDiedOrDownedThoughtsUtility.RemoveLostThoughts(__instance);
                     PawnDiedOrDownedThoughtsUtility.RemoveResuedRelativeThought(__instance);
-                    return false;
                 }
-                // TODO: here problem, if someone from true colonist die, will be unhappy all citizens:(
-                return true;
+
+                // TODO: nobody cares about original pawns because it like goverment. Joke. Sometimes people love goverment, need the loyalty system
+                return false;
             }
         }
 

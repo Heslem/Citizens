@@ -1,7 +1,7 @@
 ﻿using RimWorld;
 using Verse;
 
-namespace Citizens.Utils
+namespace Citizens
 {
     internal static class PawnUtils
     {
@@ -60,6 +60,31 @@ namespace Citizens.Utils
             }
 
             return pawn;
+        }
+
+
+        public enum BanishOrDeath
+        {
+            Banish,
+            Death
+        }
+
+        public static void GiveThoughtBecauseOfDeathOrBanish(in Pawn pawn, bool isDeath)
+        {
+            foreach (var other in Citizens.Instance.Pawns)
+            {
+                if (other == null || other.Faction != Faction.OfPlayer)
+                    continue;
+                int opinion = other.relations.OpinionOf(pawn);
+
+                if (opinion > CitizensSettings.opinionThreshold)
+                {
+                    if (isDeath)
+                        other.needs.mood.thoughts.memories.TryGainMemory(ThoughtDef.Named("MyFriendDied"));
+                    else
+                        other.needs.mood.thoughts.memories.TryGainMemory(ThoughtDef.Named("MyFriendWasBanish"));
+                }
+            }
         }
     }
 }
