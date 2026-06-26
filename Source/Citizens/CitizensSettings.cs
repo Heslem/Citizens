@@ -24,6 +24,7 @@ namespace Citizens
         public static bool debuffImmigrants = true;
         public static bool isJustMigrants = false;
         public static int skillThreshold = 6;
+        public static int opinionThreshold = 20;
 
         private static string temp;
         public static void DoSettingsWindowContents(Rect inRect)
@@ -62,6 +63,10 @@ namespace Citizens
             }
 
             list.CheckboxLabeled("Citizens_SettingsAllowBanish".Translate(), ref allowBanish, "Citizents_SettingsAllowBanishTooltip".Translate());
+            if (allowBanish)
+            {
+                opinionThreshold = (int)list.SliderLabeled("Citizens_OpinionThreshold".Translate(opinionThreshold), opinionThreshold, -20, 20, 0.5f, "Citizens_OpinionThresholdTooltip".Translate());
+            }
             
             list.End();
         }
@@ -80,6 +85,7 @@ namespace Citizens
             Scribe_Values.Look(ref maxCitizens, "maxCitizens", 100);
             Scribe_Values.Look(ref allowBanish, "allowBanish", true);
             Scribe_Values.Look(ref skillThreshold, "allowBanish", 6);
+            Scribe_Values.Look(ref opinionThreshold, "opinionThreshold", 20);
         }
     }
 }

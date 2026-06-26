@@ -1,33 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <Citizens>Citizens</Citizens>
+  <Citizens>Граждане</Citizens>
 
-  <Citizens_ImmigrantsComing>Immigrants coming</Citizens_ImmigrantsComing>
-  <Citizens_ImmigrantsComingLabel>Immigrants will arrive in {0}</Citizens_ImmigrantsComingLabel>
-  <Citizens_ImmigrantsLetter>Immigrants!</Citizens_ImmigrantsLetter>
-  <Citizens_ImmigrantsLetterDesc>People from nearby areas have learned about the good land! {0} people are heading your way</Citizens_ImmigrantsLetterDesc>
-  <Citizens_ImmigrantsArriveLetter>Immigrants have arrived!</Citizens_ImmigrantsArriveLetter>
-  <Citizens_ImmigrantsArriveLetterDesc>{0} immigrants have arrived at your colony</Citizens_ImmigrantsArriveLetterDesc>
-  <Citizens_BanishLabel>Banish</Citizens_BanishLabel>
-  <Citizens_BanishDesc>If you don't like someone, banish them, but keep in mind that their loved ones will be upset.</Citizens_BanishDesc>
+  <Citizens_ImmigrantsComing>Иммигранты идут</Citizens_ImmigrantsComing>
+  <Citizens_ImmigrantsComingLabel>Иммигранты придут через {0}</Citizens_ImmigrantsComingLabel>
+  <Citizens_ImmigrantsLetter>Иммигранты!</Citizens_ImmigrantsLetter>
+  <Citizens_ImmigrantsLetterDesc>Люди с ближайших территорий прознали о хорошей земле! К вам направляется {0} человек</Citizens_ImmigrantsLetterDesc>
+  <Citizens_ImmigrantsArriveLetter>Иммигранты прибыли!</Citizens_ImmigrantsArriveLetter>
+  <Citizens_ImmigrantsArriveLetterDesc>К вам прибыли имигранты в количестве {0} человек</Citizens_ImmigrantsArriveLetterDesc>
+  <Citizens_BanishLabel>Выгнать</Citizens_BanishLabel>
+  <Citizens_BanishDesc>Если вам не нравится человек, выгоняйте, но учтите, близкие расстрояться.</Citizens_BanishDesc>
   
-  <Citizens_ImmigrantsFearLetter>Immigrants</Citizens_ImmigrantsFearLetter>
-  <Citizens_ImmigrantsFearLetterDesc>Unpleasant rumors about you are spreading around the area, so immigrants will not come</Citizens_ImmigrantsFearLetterDesc>
+  <Citizens_ImmigrantsFearLetter>Иммигранты</Citizens_ImmigrantsFearLetter>
+  <Citizens_ImmigrantsFearLetterDesc>По округе разлетаются неприятные слухи о вас, поэтому иммигранты не придут</Citizens_ImmigrantsFearLetterDesc>
   
-  <Citizens_SettingsIsJustImmigrants>Immigrants only</Citizens_SettingsIsJustImmigrants>
-  <Citizens_SettingsIsJustImmigrantsTooltip>When enabled, regular pawns will arrive instead of settlers.</Citizens_SettingsIsJustImmigrantsTooltip>
-  <Citizens_SettingsMoodThreshold>Mood threshold: {0}</Citizens_SettingsMoodThreshold>
-  <Citizens_SettingsMoodThresholdTooltip>Immigrants will only come if the colony's overall mood is above the threshold.</Citizens_SettingsMoodThresholdTooltip>
-  <Citizens_SettingsUnsuccessfulImmigration>Notification about poor immigration conditions</Citizens_SettingsUnsuccessfulImmigration>
-  <Citizents_SettingsUnsuccessfulImmigrationTooltip>Warning that conditions in the colony are poor.</Citizents_SettingsUnsuccessfulImmigrationTooltip>
-  <Citizens_SettingsMaxCitizens>Maximum number of settlers</Citizens_SettingsMaxCitizens>
-  <Citizens_SettingsImmigrantTimeToArriveDays>Immigrant arrival time</Citizens_SettingsImmigrantTimeToArriveDays>
-  <Citizens_SettingsChildrenChange>Chance of child birth: {0}</Citizens_SettingsChildrenChange>
-  <Citizens_SettingsDebuffImmigrants>Settler debuff</Citizens_SettingsDebuffImmigrants>
-  <Citizens_Citizens_SettingsDebuffImmigrantsTooltip>Only keeps high skills active while disabling other work.</Citizens_Citizens_SettingsDebuffImmigrantsTooltip>
-  <Citizens_SettingsSkillThreshold>Skill threshold: {0}</Citizens_SettingsSkillThreshold>
-  <Citizens_SettingsSkillThresholdTooltip>If a pawn's skill is lower than this number, the skill is disabled</Citizens_SettingsSkillThresholdTooltip>
-  <Citizens_SettingsDependOnMoodAndWealth>Number of immigrants depends on wealth and mood</Citizens_SettingsDependOnMoodAndWealth>
-  <Citizens_SettingsMaxImmigrant>Number of migrants per wave</Citizens_SettingsMaxImmigrant>
-  <Citizens_SettingsAllowBanish>Allow 'Banish' button</Citizens_SettingsAllowBanish>
+  <Citizens_SettingsIsJustImmigrants>Иммигранты без жителей</Citizens_SettingsIsJustImmigrants>
+  <Citizens_SettingsIsJustImmigrantsTooltip>При включении будут приходить обычные пешки, а не жители.</Citizens_SettingsIsJustImmigrantsTooltip>
+  <Citizens_SettingsMoodThreshold>Порог настрояния: {0}</Citizens_SettingsMoodThreshold>
+  <Citizens_SettingsMoodThresholdTooltip>Иммигранты будут приходить только если общее настроение колонии выше порога.</Citizens_SettingsMoodThresholdTooltip>
+  <Citizens_SettingsUnsuccessfulImmigration>Уведомление о плохих условиях для имиграции</Citizens_SettingsUnsuccessfulImmigration>
+  <Citizents_SettingsUnsuccessfulImmigrationTooltip>Предупрежение о том, что в колонии плохие условия.</Citizents_SettingsUnsuccessfulImmigrationTooltip>
+  <Citizens_SettingsMaxCitizens>Максимальное количество жителей</Citizens_SettingsMaxCitizens>
+  <Citizens_SettingsImmigrantTimeToArriveDays>Время прибытия иммигрантов</Citizens_SettingsImmigrantTimeToArriveDays>
+  <Citizens_SettingsChildrenChange>Шанс на появления ребенка: {0}</Citizens_SettingsChildrenChange>
+  <Citizens_SettingsDebuffImmigrants>Дебафф жителей</Citizens_SettingsDebuffImmigrants>
+  <Citizens_Citizens_SettingsDebuffImmigrantsTooltip>Оставляет активными только высокие навыки отключая другую работу.</Citizens_Citizens_SettingsDebuffImmigrantsTooltip>
+  <Citizens_SettingsSkillThreshold>Порог навыка: {0}</Citizens_SettingsSkillThreshold>
+  <Citizens_SettingsSkillThresholdTooltip>Если у пешки навык меньше чем это число, то навык отключается</Citizens_SettingsSkillThresholdTooltip>
+  <Citizens_SettingsDependOnMoodAndWealth>Количество иммигрантов зависит от богатства и настроения</Citizens_SettingsDependOnMoodAndWealth>
+  <Citizens_SettingsMaxImmigrant>Количество мигрантов в одной волне</Citizens_SettingsMaxImmigrant>
+  <Citizens_SettingsAllowBanish>Разрешить кнопку "Выгнать"</Citizens_SettingsAllowBanish>
+  <Citizens_OpinionThreshold>Порог мнения чтобы житель расстроился</Citizens_OpinionThreshold>
+  <Citizens_OpinionThresholdTooltip>Устанавливает значение при котором житель расстроиться от смерти или изгнания другого жителя</Citizens_OpinionThresholdTooltip>
 </LanguageData>

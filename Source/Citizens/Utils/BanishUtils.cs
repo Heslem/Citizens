@@ -15,25 +15,23 @@ namespace Citizens
         // TODO: //Find.WorldPawns.PassToWorld(m, RimWorld.Planet.PawnDiscardDecideMode.KeepForever);
         internal static void Banish(Pawn pawn)
         {
-            foreach (var other in pawn.relations.PotentiallyRelatedPawns)
+            if (Citizens.Instance.Pawns.Contains(pawn))
+            {
+                Citizens.Instance.Pawns.Remove(pawn);
+            }
+
+            foreach (var other in Citizens.Instance.Pawns)
             {
                 if (other == null || other.Faction != Faction.OfPlayer)
                     continue;
                 int opinion = other.relations.OpinionOf(pawn);
                 
-                // TODO: setting
-                if (opinion > 20)
+                if (opinion > CitizensSettings.opinionThreshold)
                 {
                     other.needs.mood.thoughts.memories.TryGainMemory(ThoughtDef.Named("MyFriendWasBanish"));
                 }
             }
             PawnBanishUtility.Banish(pawn, false);
-
-            if (Citizens.Instance.Pawns.Contains(pawn))
-            {
-
-                Citizens.Instance.Pawns.Remove(pawn);
-            }
         }
     }
 }
