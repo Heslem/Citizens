@@ -32,4 +32,5 @@
   <Citizens_SettingsAllowBanish>Разрешить кнопку "Выгнать"</Citizens_SettingsAllowBanish>
   <Citizens_OpinionThreshold>Порог мнения чтобы житель расстроился</Citizens_OpinionThreshold>
   <Citizens_OpinionThresholdTooltip>Устанавливает значение при котором житель расстроиться от смерти или изгнания другого жителя</Citizens_OpinionThresholdTooltip>
+  <Citizens_SettingsWorkbenchAssigment>Включить установку хозяина для верстаков</Citizens_SettingsWorkbenchAssigment>
 </LanguageData>

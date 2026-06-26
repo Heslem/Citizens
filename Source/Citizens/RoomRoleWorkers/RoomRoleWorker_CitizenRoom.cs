@@ -10,7 +10,7 @@ namespace Citizens
 {
     internal class RoomRoleWorker_CitizenRoom : RoomRoleWorker
     {
-        
+
         public override float GetScore(Room room)
         {
             int num = 0;
@@ -30,7 +30,7 @@ namespace Citizens
 
                     if (bedOwner.GetComp<CitizenComp>().isCitizen)
                     {
-                        
+
                         num++;
                     }
                 }

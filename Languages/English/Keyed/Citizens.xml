@@ -32,4 +32,5 @@
   <Citizens_SettingsAllowBanish>Allow 'Banish' button</Citizens_SettingsAllowBanish>
   <Citizens_OpinionThreshold>Opinion threshold for a settler to become upset</Citizens_OpinionThreshold>
   <Citizens_OpinionThresholdTooltip>Sets the value at which a settler becomes upset by the death or banishment of another settler</Citizens_OpinionThresholdTooltip>
+  <Citizens_SettingsWorkbenchAssigment>Enable assignment for workbenches</Citizens_SettingsWorkbenchAssigment>
 </LanguageData>

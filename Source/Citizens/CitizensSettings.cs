@@ -25,6 +25,7 @@ namespace Citizens
         public static bool isJustMigrants = false;
         public static int skillThreshold = 6;
         public static int opinionThreshold = 20;
+        public static bool workbenchAssigment = true;
 
         private static string temp;
         public static void DoSettingsWindowContents(Rect inRect)
@@ -67,6 +68,8 @@ namespace Citizens
             {
                 opinionThreshold = (int)list.SliderLabeled("Citizens_OpinionThreshold".Translate(opinionThreshold), opinionThreshold, -20, 20, 0.5f, "Citizens_OpinionThresholdTooltip".Translate());
             }
+
+            list.CheckboxLabeled("Citizens_SettingsWorkbenchAssigment".Translate(), ref workbenchAssigment);
             
             list.End();
         }
@@ -85,7 +88,8 @@ namespace Citizens
             Scribe_Values.Look(ref maxCitizens, "maxCitizens", 100);
             Scribe_Values.Look(ref allowBanish, "allowBanish", true);
             Scribe_Values.Look(ref skillThreshold, "allowBanish", 6);
-            Scribe_Values.Look(ref opinionThreshold, "opinionThreshold", 20);
+            Scribe_Values.Look(ref opinionThreshold, "opinionThreshold", 20); 
+            Scribe_Values.Look(ref workbenchAssigment, "workbenchAssigment", true);
         }
     }
 }
